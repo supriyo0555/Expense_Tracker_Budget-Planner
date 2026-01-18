@@ -1,1 +1,5 @@
-# Expense_Tracker_Budget-Planner
+# Expense Tracker & Budget Planner
+• Built using HTML, CSS, JavaScript
+• Implemented income-expense tracking with LocalStorage
+• Designed responsive and user-friendly UI
+• Added real-time balance calculation
